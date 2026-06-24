@@ -1,0 +1,19 @@
+Jaavascript is the popular languqge used to write code in web browsers.
+But it is interpreted, so it is slow.
+But all the browsers supported it, so it became popular.
+All the bowsers optimized Javascript to make their browser popular.
+But Javascript was slow compared to other popular languqges.
+Javascript is being used for a long time.
+No replacement has come for it for a long time.
+Google chrome introduced Pnacl.
+It was written in C.
+So it was fast.
+Google chrome is the browser used on most computers and mobile phones.
+So if a develop an app using Pnacl it has a great reach.
+Mozilla firefox introduced asm.js.
+It was fasfer than Javascript.
+It was still javscript, so was slower than other languqges.
+Mozilla firefox introduced webassembly.
+It was adapted by other browsers also.
+It was compiled, so was fast.
+But it has a disadvqntqge, it is bigger in size compared to javascript, so takes more time to download outeighing its advantages, espesially if written in C, Rust made the size smaller, but was still larger than javascript.
